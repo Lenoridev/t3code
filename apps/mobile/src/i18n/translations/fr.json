@@ -3387,6 +3387,10 @@
   "5939640a1b139c05": [["count", "plural", { "one": ["Tentative de lister les fils ", ["count"], " fois"], "other": ["Tentative de lister les fils ", ["count"], " fois"] }]],
   "231ec63090e5651e": [["count", "plural", { "one": ["Statut des tâches vérifié ", ["count"], " fois"], "other": ["Statut des tâches vérifié ", ["count"], " fois"] }]],
   "89dca2d0c13ec76a": [["count", "plural", { "one": ["Tentative de vérifier le statut des tâches ", ["count"], " fois"], "other": ["Tentative de vérifier le statut des tâches ", ["count"], " fois"] }]],
+  "3377ea5036240805": [["count", "plural", { "one": ["Surveillance de ", ["count"], " commande"], "other": ["Surveillance de ", ["count"], " commandes"] }]],
+  "7eef14e5bfd3303d": [["count", "plural", { "one": ["Tentative de suivi de ", ["count"], " commande"], "other": ["Tentative de suivi de ", ["count"], " commandes"] }]],
+  "777b378e974f14d8": [["count", "plural", { "one": ["Fin de la surveillance de ", ["count"], " commande"], "other": ["Fin de la surveillance de ", ["count"], " commandes"] }]],
+  "6fd47dd4f7d9cf96": [["count", "plural", { "one": ["Tentative d’arrêt du suivi de ", ["count"], " commande"], "other": ["Tentative d’arrêt du suivi de ", ["count"], " commandes"] }]],
   "52e7d684c3a53745": [["count", "plural", { "one": ["Attentes en arrière-plan mises à jour ", ["count"], " fois"], "other": ["Attentes en arrière-plan mises à jour ", ["count"], " fois"] }]],
   "2658f051a485969e": [["count", "plural", { "one": ["Tentative de mettre à jour les attentes en arrière-plan ", ["count"], " fois"], "other": ["Tentative de mettre à jour les attentes en arrière-plan ", ["count"], " fois"] }]],
   "6f4cb98b3a822d5c": [["count", "plural", { "one": ["Tâches planifiées listées ", ["count"], " fois"], "other": ["Tâches planifiées listées ", ["count"], " fois"] }]],
@@ -7741,6 +7745,14 @@
   "7691b8f075264bbf": [["count", "plural", { "one": ["Outils T3 recherchés ", ["count"], " fois"], "other": ["Outils T3 recherchés ", ["count"], " fois"] }]],
   "8da6d26f2524bdc3": [["count", "plural", { "one": ["Tentative de recherche d’outils T3 ", ["count"], " fois"], "other": ["Tentative de recherche d’outils T3 ", ["count"], " fois"] }]],
   "0bbbf11cb77ddc50": [["status", "select", { "completed": "Outils T3 recherchés", "declined": "Refus de rechercher des outils T3", "failed": "Impossible de rechercher des outils T3", "inProgress": "Recherche d’outils T3", "other": "Recherche d’outils T3", "stopped": "Arrêt de la recherche d’outils T3" }]],
+  "3ddaaea34aa49dcb": [["status", "select", { "completed": "Suivi d’une commande", "declined": "Refus de suivre une commande", "failed": "Impossible de suivre une commande", "inProgress": "Suivi d’une commande", "other": "Suivi d’une commande", "stopped": "Arrêt du suivi d’une commande" }]],
+  "474493dc5ae8055d": [
+    [
+      "status",
+      "select",
+      { "completed": "Suivi d’une commande arrêté", "declined": "Refus d’arrêter le suivi d’une commande", "failed": "Impossible d’arrêter le suivi d’une commande", "inProgress": "Arrêt du suivi d’une commande", "other": "Arrêt du suivi d’une commande", "stopped": "Interruption de l’arrêt du suivi d’une commande" }
+    ]
+  ],
   "5743338afcf5b9ca": "Demandez à un agent dans T3 Code de créer un widget",
   "16c8e9fab922a117": "Ce widget a été supprimé",
   "78ec8705c8d14b46": "Mis à jour {time}",

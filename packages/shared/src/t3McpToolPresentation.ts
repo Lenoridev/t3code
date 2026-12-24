@@ -23,6 +23,8 @@ export type T3McpToolSummaryAction =
   | "thread-interrupt"
   | "workflow-stop"
   | "background-wait"
+  | "watch-command"
+  | "unwatch-command"
   | "thread-configuration"
   | "thread-configure"
   | "thread-fork"
@@ -171,6 +173,11 @@ const T3_MCP_TOOL_DEFINITIONS = {
     ["Stop watching", "Unwatching", "Stopped watching", "a pull request"],
     "unwatch-pr",
     "pull-request",
+  ),
+  watch_command: tool(["Watch", "Watching", "Watching", "a command"], "watch-command"),
+  unwatch_command: tool(
+    ["Stop watching", "Unwatching", "Stopped watching", "a command"],
+    "unwatch-command",
   ),
   write_pull_request_guides: tool(
     ["Write", "Writing", "Started writing", "review guides"],

@@ -966,6 +966,8 @@ function summaryActionPriority(action: ToolGroupAction | T3McpToolSummaryAction)
     case "thread-interrupt":
     case "workflow-stop":
     case "background-wait":
+    case "watch-command":
+    case "unwatch-command":
     case "schedule-create":
     case "schedule-update":
     case "schedule-delete":

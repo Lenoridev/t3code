@@ -456,6 +456,12 @@
   "89dca2d0c13ec76a": [
     ["count", "plural", { "few": ["Próbowano sprawdzić status zadania ", ["count"], " razy"], "many": ["Próbowano sprawdzić status zadania ", ["count"], " razy"], "one": ["Próbowano sprawdzić status zadania ", ["count"], " raz"], "other": ["Próbowano sprawdzić status zadania ", ["count"], " razy"] }]
   ],
+  "3377ea5036240805": [["count", "plural", { "few": ["Obserwowano ", ["count"], " polecenia"], "many": ["Obserwowano ", ["count"], " poleceń"], "one": ["Obserwowano ", ["count"], " polecenie"], "other": ["Obserwowano ", ["count"], " polecenia"] }]],
+  "7eef14e5bfd3303d": [["count", "plural", { "few": ["Próbowano obserwować ", ["count"], " polecenia"], "many": ["Próbowano obserwować ", ["count"], " poleceń"], "one": ["Próbowano obserwować ", ["count"], " polecenie"], "other": ["Próbowano obserwować ", ["count"], " polecenia"] }]],
+  "777b378e974f14d8": [["count", "plural", { "few": ["Zakończono obserwację ", ["count"], " poleceń"], "many": ["Zakończono obserwację ", ["count"], " poleceń"], "one": ["Zakończono obserwację ", ["count"], " polecenia"], "other": ["Zakończono obserwację ", ["count"], " polecenia"] }]],
+  "6fd47dd4f7d9cf96": [
+    ["count", "plural", { "few": ["Próbowano zakończyć obserwację ", ["count"], " poleceń"], "many": ["Próbowano zakończyć obserwację ", ["count"], " poleceń"], "one": ["Próbowano zakończyć obserwację ", ["count"], " polecenia"], "other": ["Próbowano zakończyć obserwację ", ["count"], " polecenia"] }]
+  ],
   "52e7d684c3a53745": [["count", "plural", { "few": ["Zaktualizowano oczekiwania w tle ", ["count"], " razy"], "many": ["Zaktualizowano oczekiwania w tle ", ["count"], " razy"], "one": ["Zaktualizowano oczekiwania w tle ", ["count"], " raz"], "other": ["Zaktualizowano oczekiwania w tle ", ["count"], " razy"] }]],
   "2658f051a485969e": [
     [
@@ -13542,6 +13548,21 @@
   "8da6d26f2524bdc3": [["count", "plural", { "one": ["Próbowano przeszukać narzędzia T3 ", ["count"], " raz"], "few": ["Próbowano przeszukać narzędzia T3 ", ["count"], " razy"], "many": ["Próbowano przeszukać narzędzia T3 ", ["count"], " razy"], "other": ["Próbowano przeszukać narzędzia T3 ", ["count"], " razy"] }]],
   "0bbbf11cb77ddc50": [
     ["status", "select", { "completed": "Przeszukano narzędzia T3", "declined": "Odrzucono przeszukiwanie narzędzi T3", "failed": "Nie udało się przeszukać narzędzi T3", "inProgress": "Przeszukiwanie narzędzi T3", "other": "Przeszukiwanie narzędzi T3", "stopped": "Zatrzymano przeszukiwanie narzędzi T3" }]
+  ],
+  "3ddaaea34aa49dcb": [["status", "select", { "completed": "Obserwowano polecenie", "declined": "Odrzucono obserwowanie polecenia", "failed": "Nie udało się obserwować polecenia", "inProgress": "Obserwowanie polecenia", "other": "Obserwowanie polecenia", "stopped": "Zatrzymano obserwowanie polecenia" }]],
+  "474493dc5ae8055d": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "Zatrzymano obserwację polecenia",
+        "declined": "Odrzucono żądanie zatrzymania obserwacji polecenia",
+        "failed": "Nie udało się zatrzymać obserwacji polecenia",
+        "inProgress": "Anulowanie obserwacji polecenia",
+        "other": "Anulowanie obserwacji polecenia",
+        "stopped": "Zatrzymano anulowanie obserwacji polecenia"
+      }
+    ]
   ],
   "b4ed5e8267765416": [
     ["count", "plural", { "few": ["Ustawiono widżety ekranu początkowego ", ["count"], " razy"], "many": ["Ustawiono widżety ekranu początkowego ", ["count"], " razy"], "one": ["Ustawiono widżet ekranu początkowego ", ["count"], " raz"], "other": ["Ustawiono widżety ekranu początkowego ", ["count"], " razy"] }]

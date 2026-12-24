@@ -3415,6 +3415,10 @@
   "5939640a1b139c05": [["count", "plural", { "one": ["Versucht, Threads ", ["count"], "-mal aufzulisten"], "other": ["Versucht, Threads ", ["count"], "-mal aufzulisten"] }]],
   "231ec63090e5651e": [["count", "plural", { "one": ["Aufgabenstatus ", ["count"], "-mal geprüft"], "other": ["Aufgabenstatus ", ["count"], "-mal geprüft"] }]],
   "89dca2d0c13ec76a": [["count", "plural", { "one": ["Versucht, den Aufgabenstatus ", ["count"], "-mal zu prüfen"], "other": ["Versucht, den Aufgabenstatus ", ["count"], "-mal zu prüfen"] }]],
+  "3377ea5036240805": [["count", "plural", { "one": ["Beobachtet ", ["count"], " Befehl"], "other": ["Beobachtet ", ["count"], " Befehle"] }]],
+  "7eef14e5bfd3303d": [["count", "plural", { "one": ["Versucht, ", ["count"], " Befehl zu beobachten"], "other": ["Versucht, ", ["count"], " Befehle zu beobachten"] }]],
+  "777b378e974f14d8": [["count", "plural", { "one": ["Beobachtung von ", ["count"], " Befehl beendet"], "other": ["Beobachtung von ", ["count"], " Befehlen beendet"] }]],
+  "6fd47dd4f7d9cf96": [["count", "plural", { "one": ["Versucht, das Beobachten von ", ["count"], " Befehl zu beenden"], "other": ["Versucht, das Beobachten von ", ["count"], " Befehlen zu beenden"] }]],
   "52e7d684c3a53745": [["count", "plural", { "one": ["Hintergrund-Wartevorgänge ", ["count"], "-mal aktualisiert"], "other": ["Hintergrund-Wartevorgänge ", ["count"], "-mal aktualisiert"] }]],
   "2658f051a485969e": [["count", "plural", { "one": ["Versucht, Hintergrund-Wartevorgänge ", ["count"], "-mal zu aktualisieren"], "other": ["Versucht, Hintergrund-Wartevorgänge ", ["count"], "-mal zu aktualisieren"] }]],
   "6f4cb98b3a822d5c": [["count", "plural", { "one": ["Geplante Aufgaben ", ["count"], "-mal aufgelistet"], "other": ["Geplante Aufgaben ", ["count"], "-mal aufgelistet"] }]],
@@ -7880,6 +7884,21 @@
   "8da6d26f2524bdc3": [["count", "plural", { "one": ["Versucht, T3-Tools ", ["count"], "-mal zu durchsuchen"], "other": ["Versucht, T3-Tools ", ["count"], "-mal zu durchsuchen"] }]],
   "0bbbf11cb77ddc50": [
     ["status", "select", { "completed": "T3-Tools durchsucht", "declined": "Durchsuchen von T3-Tools abgelehnt", "failed": "T3-Tools konnten nicht durchsucht werden", "inProgress": "T3-Tools werden durchsucht", "other": "T3-Tools werden durchsucht", "stopped": "Durchsuchen von T3-Tools abgebrochen" }]
+  ],
+  "3ddaaea34aa49dcb": [["status", "select", { "completed": "Befehl wird beobachtet", "declined": "Beobachten eines Befehls abgelehnt", "failed": "Befehl konnte nicht beobachtet werden", "inProgress": "Befehl wird beobachtet", "other": "Befehl wird beobachtet", "stopped": "Beobachten eines Befehls abgebrochen" }]],
+  "474493dc5ae8055d": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "Beobachtung eines Befehls beendet",
+        "declined": "Beenden der Beobachtung eines Befehls abgelehnt",
+        "failed": "Beobachtung eines Befehls konnte nicht beendet werden",
+        "inProgress": "Beobachtung eines Befehls wird beendet",
+        "other": "Beobachtung eines Befehls wird beendet",
+        "stopped": "Beenden der Beobachtung eines Befehls abgebrochen"
+      }
+    ]
   ],
   "5743338afcf5b9ca": "Bitte einen Agenten in T3 Code, ein Widget zu erstellen",
   "16c8e9fab922a117": "Dieses Widget wurde gelöscht",

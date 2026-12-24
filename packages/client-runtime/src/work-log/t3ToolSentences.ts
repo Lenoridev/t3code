@@ -2025,4 +2025,38 @@ const T3_TOOL_SENTENCES: ReadonlyMap<string, T3ToolSentence> = new Map<string, T
         )}`,
     },
   ],
+  [
+    "Watch\nWatching\nWatching\na command",
+    {
+      detail: ({ status }: { status: string }) =>
+        msg`${select(
+          { status },
+          {
+            inProgress: "Watching a command",
+            completed: "Watching a command",
+            failed: "Failed to watch a command",
+            declined: "Declined to watch a command",
+            stopped: "Stopped watching a command",
+            other: "Watching a command",
+          },
+        )}`,
+    },
+  ],
+  [
+    "Stop watching\nUnwatching\nStopped watching\na command",
+    {
+      detail: ({ status }: { status: string }) =>
+        msg`${select(
+          { status },
+          {
+            inProgress: "Unwatching a command",
+            completed: "Stopped watching a command",
+            failed: "Failed to stop watching a command",
+            declined: "Declined to stop watching a command",
+            stopped: "Stopped unwatching a command",
+            other: "Unwatching a command",
+          },
+        )}`,
+    },
+  ],
 ]);

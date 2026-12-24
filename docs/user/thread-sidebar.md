@@ -104,6 +104,17 @@ On web and desktop, set **Settings → General → Project order** to **Manual**
 
 Customize presets in **Settings → Threads → Snooze options** (durations like `3 hours` or times like `9:00 PM tomorrow`), or pick **Snooze → Custom…** for an exact date/time or duration. **Snooze → Indefinitely** keeps a thread snoozed until you wake it (it still wakes early on approvals, questions, errors, or new messages). Choose **Wake thread** to bring a thread back early.
 
+## Let an agent wait for something
+
+An agent can wait for anything a shell command can check, such as a reply to an issue, a deploy, or a long job. Ask it to watch for the change: for example, "tell me when someone answers issue 42". It ends its turn, T3 Code runs the command every 10 minutes (or another interval you ask for) without using tokens, and wakes the agent when the output changes.
+
+- The thread stays in **Working** and does not settle on its own while a watch runs. The running background work above the composer shows what it waits for and the exact command.
+- The thread needs **Full access**, because T3 Code runs the command without asking each time. Lowering the access mode ends the watch.
+- **Stop**, settling, or archiving the thread ends its watches. So do 8 failed checks in a row, and the agent then tells you why.
+- A thread can watch up to 5 commands. Subagents cannot watch commands.
+
+For pull requests, use [pull request watching](./source-control.md#linked-pull-requests-and-watching) instead.
+
 ## Link a pull request
 
 The server automatically links open PRs matching an unsettled thread's branch. On web/desktop, right-click any PR link in a thread and choose **Link to thread** or **Unlink from thread** to override it.

@@ -1252,6 +1252,52 @@ export function summarizeT3ToolCalls(
           );
       break;
     }
+    case "watch-command": {
+      const count = selected.length;
+      label = done
+        ? resolve(
+            msg`${plural(
+              { count },
+              {
+                one: part`Watching ${{ count }} command`,
+                other: part`Watching ${{ count }} commands`,
+              },
+            )}`,
+          )
+        : resolve(
+            msg`${plural(
+              { count },
+              {
+                one: part`Tried to watch ${{ count }} command`,
+                other: part`Tried to watch ${{ count }} commands`,
+              },
+            )}`,
+          );
+      break;
+    }
+    case "unwatch-command": {
+      const count = selected.length;
+      label = done
+        ? resolve(
+            msg`${plural(
+              { count },
+              {
+                one: part`Stopped watching ${{ count }} command`,
+                other: part`Stopped watching ${{ count }} commands`,
+              },
+            )}`,
+          )
+        : resolve(
+            msg`${plural(
+              { count },
+              {
+                one: part`Tried to stop watching ${{ count }} command`,
+                other: part`Tried to stop watching ${{ count }} commands`,
+              },
+            )}`,
+          );
+      break;
+    }
     case "background-wait": {
       const count = selected.length;
       label = done

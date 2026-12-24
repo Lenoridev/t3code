@@ -354,6 +354,10 @@
   "5939640a1b139c05": [["count", "plural", { "one": ["Intentó listar hilos ", ["count"], " vez"], "other": ["Intentó listar hilos ", ["count"], " veces"] }]],
   "231ec63090e5651e": [["count", "plural", { "one": ["Consultó el estado de tareas ", ["count"], " vez"], "other": ["Consultó el estado de tareas ", ["count"], " veces"] }]],
   "89dca2d0c13ec76a": [["count", "plural", { "one": ["Intentó consultar el estado de tareas ", ["count"], " vez"], "other": ["Intentó consultar el estado de tareas ", ["count"], " veces"] }]],
+  "3377ea5036240805": [["count", "plural", { "one": ["Siguiendo ", ["count"], " comando"], "other": ["Siguiendo ", ["count"], " comandos"] }]],
+  "7eef14e5bfd3303d": [["count", "plural", { "one": ["Intentó seguir ", ["count"], " comando"], "other": ["Intentó seguir ", ["count"], " comandos"] }]],
+  "777b378e974f14d8": [["count", "plural", { "one": ["Se dejó de seguir ", ["count"], " comando"], "other": ["Se dejaron de seguir ", ["count"], " comandos"] }]],
+  "6fd47dd4f7d9cf96": [["count", "plural", { "one": ["Intentó dejar de seguir ", ["count"], " comando"], "other": ["Intentó dejar de seguir ", ["count"], " comandos"] }]],
   "52e7d684c3a53745": [["count", "plural", { "one": ["Actualizó esperas en segundo plano ", ["count"], " vez"], "other": ["Actualizó esperas en segundo plano ", ["count"], " veces"] }]],
   "2658f051a485969e": [["count", "plural", { "one": ["Intentó actualizar esperas en segundo plano ", ["count"], " vez"], "other": ["Intentó actualizar esperas en segundo plano ", ["count"], " veces"] }]],
   "6f4cb98b3a822d5c": [["count", "plural", { "one": ["Listó tareas programadas ", ["count"], " vez"], "other": ["Listó tareas programadas ", ["count"], " veces"] }]],
@@ -12797,6 +12801,10 @@
   "8da6d26f2524bdc3": [["count", "plural", { "one": ["Intentó buscar herramientas de T3 ", ["count"], " vez"], "other": ["Intentó buscar herramientas de T3 ", ["count"], " veces"] }]],
   "0bbbf11cb77ddc50": [
     ["status", "select", { "completed": "Buscó herramientas de T3", "declined": "Se rechazó buscar herramientas de T3", "failed": "No se pudieron buscar herramientas de T3", "inProgress": "Buscando herramientas de T3", "other": "Buscando herramientas de T3", "stopped": "Se dejó de buscar herramientas de T3" }]
+  ],
+  "3ddaaea34aa49dcb": [["status", "select", { "completed": "Siguiendo un comando", "declined": "Se rechazó seguir un comando", "failed": "No se pudo seguir un comando", "inProgress": "Siguiendo un comando", "other": "Siguiendo un comando", "stopped": "Se dejó de seguir un comando" }]],
+  "474493dc5ae8055d": [
+    ["status", "select", { "completed": "Dejó de seguir un comando", "declined": "Se rechazó dejar de seguir un comando", "failed": "No se pudo dejar de seguir un comando", "inProgress": "Dejando de seguir un comando", "other": "Dejando de seguir un comando", "stopped": "Se dejó de dejar de seguir un comando" }]
   ],
   "b4ed5e8267765416": [["count", "plural", { "one": ["Configuró un widget de la pantalla de inicio ", ["count"], " vez"], "other": ["Configuró widgets de la pantalla de inicio ", ["count"], " veces"] }]],
   "47aa325158f38dbc": [["count", "plural", { "one": ["Intentó configurar un widget de la pantalla de inicio ", ["count"], " vez"], "other": ["Intentó configurar widgets de la pantalla de inicio ", ["count"], " veces"] }]],

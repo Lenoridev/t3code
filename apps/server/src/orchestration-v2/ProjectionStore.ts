@@ -2093,6 +2093,7 @@ const decodeSubagentThreadIds = Schema.decodeUnknownEffect(
 const SweepThread = OrchestrationV2AppThreadJsonSchema.mapFields((fields) => ({
   ...PullRequestThread.fields,
   handoff: fields.handoff,
+  commandWatches: fields.commandWatches,
   activeProviderThreadId: fields.activeProviderThreadId,
   delegatedFrom: fields.delegatedFrom,
   guestShare: fields.guestShare,
@@ -2650,6 +2651,7 @@ export function threadShellFromProjection(
     activeProviderThreadId: projection.thread.activeProviderThreadId,
     runs,
     pullRequests: projection.thread.pullRequests,
+    commandWatches: projection.thread.commandWatches,
   });
   const runningSubagentCount = deriveRunningSubagentCount({
     latestRun,
@@ -13884,6 +13886,7 @@ export const layer: Layer.Layer<ProjectionStoreV2, never, ProjectionStoreService
                     activeProviderThreadId: thread.activeProviderThreadId,
                     hasActiveRun: false,
                     pullRequests: thread.pullRequests,
+                    commandWatches: thread.commandWatches,
                   }),
                 } satisfies ProjectionSettlementCandidate;
               }),
@@ -14129,6 +14132,7 @@ export const layer: Layer.Layer<ProjectionStoreV2, never, ProjectionStoreService
             activeProviderThreadId: thread.activeProviderThreadId,
             hasActiveRun: row.active_run_id !== null,
             pullRequests: thread.pullRequests,
+            commandWatches: thread.commandWatches,
           }),
         ];
         const runningSubagentCount = deriveRunningSubagentCount({

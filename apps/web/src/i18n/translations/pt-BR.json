@@ -354,6 +354,10 @@
   "5939640a1b139c05": [["count", "plural", { "one": ["Tentou listar as threads ", ["count"], " vez"], "other": ["Tentou listar as threads ", ["count"], " vezes"] }]],
   "231ec63090e5651e": [["count", "plural", { "one": ["Verificou o status de tarefas ", ["count"], " vez"], "other": ["Verificou o status de tarefas ", ["count"], " vezes"] }]],
   "89dca2d0c13ec76a": [["count", "plural", { "one": ["Tentou verificar o status de tarefas ", ["count"], " vez"], "other": ["Tentou verificar o status de tarefas ", ["count"], " vezes"] }]],
+  "3377ea5036240805": [["count", "plural", { "one": ["Acompanhando ", ["count"], " comando"], "other": ["Acompanhando ", ["count"], " comandos"] }]],
+  "7eef14e5bfd3303d": [["count", "plural", { "one": ["Tentou acompanhar ", ["count"], " comando"], "other": ["Tentou acompanhar ", ["count"], " comandos"] }]],
+  "777b378e974f14d8": [["count", "plural", { "one": ["Parou de acompanhar ", ["count"], " comando"], "other": ["Parou de acompanhar ", ["count"], " comandos"] }]],
+  "6fd47dd4f7d9cf96": [["count", "plural", { "one": ["Tentou parar de acompanhar ", ["count"], " comando"], "other": ["Tentou parar de acompanhar ", ["count"], " comandos"] }]],
   "52e7d684c3a53745": [["count", "plural", { "one": ["Atualizou esperas em segundo plano ", ["count"], " vez"], "other": ["Atualizou esperas em segundo plano ", ["count"], " vezes"] }]],
   "2658f051a485969e": [["count", "plural", { "one": ["Tentou atualizar esperas em segundo plano ", ["count"], " vez"], "other": ["Tentou atualizar esperas em segundo plano ", ["count"], " vezes"] }]],
   "6f4cb98b3a822d5c": [["count", "plural", { "one": ["Listou as tarefas agendadas ", ["count"], " vez"], "other": ["Listou as tarefas agendadas ", ["count"], " vezes"] }]],
@@ -12757,6 +12761,21 @@
   "8da6d26f2524bdc3": [["count", "plural", { "one": ["Tentou pesquisar ferramentas do T3 ", ["count"], " vez"], "other": ["Tentou pesquisar ferramentas do T3 ", ["count"], " vezes"] }]],
   "0bbbf11cb77ddc50": [
     ["status", "select", { "completed": "Pesquisou ferramentas do T3", "declined": "Recusou-se a pesquisar ferramentas do T3", "failed": "Falha ao pesquisar ferramentas do T3", "inProgress": "Pesquisando ferramentas do T3", "other": "Pesquisando ferramentas do T3", "stopped": "Parou de pesquisar ferramentas do T3" }]
+  ],
+  "3ddaaea34aa49dcb": [["status", "select", { "completed": "Acompanhando um comando", "declined": "Recusou-se a acompanhar um comando", "failed": "Falha ao acompanhar um comando", "inProgress": "Acompanhando um comando", "other": "Acompanhando um comando", "stopped": "Parou de acompanhar um comando" }]],
+  "474493dc5ae8055d": [
+    [
+      "status",
+      "select",
+      {
+        "completed": "Parou de acompanhar um comando",
+        "declined": "Recusou-se a parar de acompanhar um comando",
+        "failed": "Falha ao parar de acompanhar um comando",
+        "inProgress": "Deixando de acompanhar um comando",
+        "other": "Deixando de acompanhar um comando",
+        "stopped": "Desistiu de parar de acompanhar um comando"
+      }
+    ]
   ],
   "b4ed5e8267765416": [["count", "plural", { "one": ["Definiu um widget da Tela de Início ", ["count"], " vez"], "other": ["Definiu widgets da Tela de Início ", ["count"], " vezes"] }]],
   "47aa325158f38dbc": [["count", "plural", { "one": ["Tentou definir um widget da Tela de Início ", ["count"], " vez"], "other": ["Tentou definir widgets da Tela de Início ", ["count"], " vezes"] }]],

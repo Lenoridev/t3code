@@ -78,6 +78,7 @@ import {
   ThreadPullRequestWatch,
   PullRequestWatchUntil,
 } from "./threadPullRequest.ts";
+import { ThreadCommandWatch } from "./threadCommandWatch.ts";
 import {
   ProviderApprovalDecision,
   ProviderApprovalFullAccessOverride,
@@ -626,6 +627,7 @@ export const OrchestrationV2AppThread = Schema.Struct({
   branchPullRequest: Schema.optional(Schema.NullOr(ThreadLinkedPullRequest)),
   /** Issues linked to this thread; optional so pre-linking servers still decode. */
   issues: Schema.optional(Schema.Array(ThreadIssueLink)),
+  commandWatches: Schema.optional(Schema.Array(ThreadCommandWatch)),
   activeProviderThreadId: Schema.NullOr(ProviderThreadId),
   historyOrigin: Schema.optional(OrchestrationV2ThreadHistoryOrigin),
   linkOrigin: Schema.optional(OrchestrationV2LinkOrigin),
@@ -4323,6 +4325,32 @@ const OrchestrationV2InternalCommand = Schema.Union([
         sections: Schema.optional(Schema.Array(PullRequestWakeSection)),
       }),
     ),
+  }),
+  /** Starts a command watch, or replaces the thread's watch with the same id. */
+  Schema.Struct({
+    type: Schema.Literal("thread.command-watch.start"),
+    commandId: CommandId,
+    threadId: ThreadId,
+    watch: ThreadCommandWatch,
+  }),
+  Schema.Struct({
+    type: Schema.Literal("thread.command-watch.stop"),
+    commandId: CommandId,
+    threadId: ThreadId,
+    /** Absent stops every command watch of the thread. */
+    watchId: Schema.optional(TrimmedNonEmptyString),
+  }),
+  /** Tells the agent what a command watch found, unless the watch or its thread ended meanwhile. */
+  Schema.Struct({
+    type: Schema.Literal("thread.command-watch.wake"),
+    commandId: CommandId,
+    threadId: ThreadId,
+    watchId: TrimmedNonEmptyString,
+    messageId: MessageId,
+    text: Schema.String,
+    notification: OrchestrationV2Notification,
+    /** The watch gave up, so this is its last message. */
+    ends: Schema.optional(Schema.Literal(true)),
   }),
   /**
    * Lifts the fence from a thread that was moved here over a link below full access. Internal:

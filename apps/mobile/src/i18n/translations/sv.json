@@ -3381,6 +3381,10 @@
   "5939640a1b139c05": [["count", "plural", { "one": ["Försökte lista trådar ", ["count"], " gång"], "other": ["Försökte lista trådar ", ["count"], " gånger"] }]],
   "231ec63090e5651e": [["count", "plural", { "one": ["Kontrollerade uppgiftsstatus ", ["count"], " gång"], "other": ["Kontrollerade uppgiftsstatus ", ["count"], " gånger"] }]],
   "89dca2d0c13ec76a": [["count", "plural", { "one": ["Försökte kontrollera uppgiftsstatus ", ["count"], " gång"], "other": ["Försökte kontrollera uppgiftsstatus ", ["count"], " gånger"] }]],
+  "3377ea5036240805": [["count", "plural", { "one": ["Bevakar ", ["count"], " kommando"], "other": ["Bevakar ", ["count"], " kommandon"] }]],
+  "7eef14e5bfd3303d": [["count", "plural", { "one": ["Försökte bevaka ", ["count"], " kommando"], "other": ["Försökte bevaka ", ["count"], " kommandon"] }]],
+  "777b378e974f14d8": [["count", "plural", { "one": ["Slutade bevaka ", ["count"], " kommando"], "other": ["Slutade bevaka ", ["count"], " kommandon"] }]],
+  "6fd47dd4f7d9cf96": [["count", "plural", { "one": ["Försökte sluta bevaka ", ["count"], " kommando"], "other": ["Försökte sluta bevaka ", ["count"], " kommandon"] }]],
   "52e7d684c3a53745": [["count", "plural", { "one": ["Uppdaterade bakgrundsväntan ", ["count"], " gång"], "other": ["Uppdaterade bakgrundsväntan ", ["count"], " gånger"] }]],
   "2658f051a485969e": [["count", "plural", { "one": ["Försökte uppdatera bakgrundsväntan ", ["count"], " gång"], "other": ["Försökte uppdatera bakgrundsväntan ", ["count"], " gånger"] }]],
   "6f4cb98b3a822d5c": [["count", "plural", { "one": ["Listade schemalagda uppgifter ", ["count"], " gång"], "other": ["Listade schemalagda uppgifter ", ["count"], " gånger"] }]],
@@ -7481,6 +7485,10 @@
   "7691b8f075264bbf": [["count", "plural", { "one": ["Sökte bland T3-verktyg ", ["count"], " gång"], "other": ["Sökte bland T3-verktyg ", ["count"], " gånger"] }]],
   "8da6d26f2524bdc3": [["count", "plural", { "one": ["Försökte söka bland T3-verktyg ", ["count"], " gång"], "other": ["Försökte söka bland T3-verktyg ", ["count"], " gånger"] }]],
   "0bbbf11cb77ddc50": [["status", "select", { "completed": "Sökte bland T3-verktyg", "declined": "Avböjde att söka bland T3-verktyg", "failed": "Kunde inte söka bland T3-verktyg", "inProgress": "Söker bland T3-verktyg", "other": "Söker bland T3-verktyg", "stopped": "Slutade söka bland T3-verktyg" }]],
+  "3ddaaea34aa49dcb": [["status", "select", { "completed": "Bevakar ett kommando", "declined": "Avböjde att bevaka ett kommando", "failed": "Kunde inte bevaka ett kommando", "inProgress": "Bevakar ett kommando", "other": "Bevakar ett kommando", "stopped": "Slutade bevaka ett kommando" }]],
+  "474493dc5ae8055d": [
+    ["status", "select", { "completed": "Slutade bevaka ett kommando", "declined": "Avböjde att sluta bevaka ett kommando", "failed": "Kunde inte sluta bevaka ett kommando", "inProgress": "Slutar bevaka ett kommando", "other": "Slutar bevaka ett kommando", "stopped": "Avbröt slutande av bevakning av ett kommando" }]
+  ],
   "5743338afcf5b9ca": "Be en agent i T3 Code att skapa en widget",
   "16c8e9fab922a117": "Den här widgeten har tagits bort",
   "78ec8705c8d14b46": "Uppdaterad {time}",

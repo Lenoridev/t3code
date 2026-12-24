@@ -2399,6 +2399,7 @@ const make = Effect.gen(function* () {
       hasPendingRecovery ||
       child.thread.limitRecovery?.autoResume === true ||
       (child.thread.pullRequests ?? []).some((link) => link.watch !== undefined) ||
+      (child.thread.commandWatches ?? []).length > 0 ||
       derivePendingBackgroundWork({
         latestRun,
         providerThreads: child.providerThreads,

@@ -239,6 +239,10 @@ export const hiddenFromOutsideClients = (): boolean => {
   return scope === undefined || scope.thread !== undefined;
 };
 
+/** For tools that wake the calling thread later: a subagent reports to its parent instead. */
+export const hiddenFromSubagentsAndOutsideClients = (): boolean =>
+  hiddenFromSubagents() && hiddenFromOutsideClients();
+
 /** `hiddenFromOutsideClients`, and hidden from a thread whose provider cannot hold for background work. */
 export const hiddenWithoutBackgroundWait = (): boolean => {
   const fiber = Fiber.getCurrent();

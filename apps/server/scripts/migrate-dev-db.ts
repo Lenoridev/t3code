@@ -218,6 +218,7 @@ const RECOVERY_KINDS = Object.keys(
 
 const CLEARED_TABLES: ReadonlyArray<string> = [
   "scheduled_tasks",
+  "command_watches",
   "orchestration_v2_effect_outbox",
   "orchestration_v2_thread_launch_workflows",
   "orchestration_command_receipts",
@@ -562,6 +563,9 @@ const pruneSnapshot = Effect.fn("pruneDevDbSnapshot")(function* (input: RunMigra
         WHERE EXISTS (
           SELECT 1 FROM json_each(payload_json, '$.pullRequests') AS link
           WHERE json_extract(link.value, '$.watch') IS NOT NULL)`;
+      yield* sql`UPDATE orchestration_v2_projection_threads
+        SET payload_json = json_remove(payload_json, '$.commandWatches')
+        WHERE json_extract(payload_json, '$.commandWatches') IS NOT NULL`;
       // Copied threads keep their real worktree paths, where a settle script would run.
       yield* sql`UPDATE projection_projects
         SET scripts_json = (
